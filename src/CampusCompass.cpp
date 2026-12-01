@@ -250,7 +250,7 @@ bool CampusCompass::ParseCommand(const string &command) {
             printShortestPath(id);
             return true;
         }
-        if (cmd == "printZone") {
+        if (cmd == "printStudentZone") {
             string id;
             if (!(iss >> id)) {
                 return fail(); // Invalid command format
